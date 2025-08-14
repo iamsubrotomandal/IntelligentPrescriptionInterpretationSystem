@@ -1,0 +1,10 @@
+{% extends 'layout.html' %}
+{% block body %}
+<div class="container py-5 text-center">
+    <h2 class="mb-4">Processed Prescription (YOLOv5 Bounding Boxes)</h2>
+    <img src="/runs/detect/exp/input.jpg" alt="Processed Prescription" class="img-fluid rounded shadow" style="max-width: 600px; border: 4px solid #007bff;">
+    <div class="mt-4">
+        <a href="/analysis" class="btn btn-secondary">Back to Analysis</a>
+    </div>
+</div>
+{% endblock %}

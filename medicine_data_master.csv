@@ -1,0 +1,145 @@
+Drug,Company,Price,Composition,Ailment,Symptoms,Age Restriction,Dosage
+Acetaminophen,Mapap,28.86,Acetaminophen,"Pain, Fever","Headache, Body pain, Fever",Adults and children over 6 years,4/day
+Ibuprofen,Advil,41.44,Ibuprofen,"Pain, Inflammation","Headache, Muscle pain, Arthritis",Adults and children over 6 months,3/day
+Aspirin,Bayer Aspirin,8.28,Acetylsalicylic Acid,"Pain, Inflammation","Headache, Arthritis, Heart attack prevention",Not recommended for children under 12,4/day
+Dextramethophan,Delsym,50.55,Dextramethorphan,Cough,"Cough, Throat irritation",Not recommended for children under 2,4/day
+Guaifenisin,Mucinex,28.65,Guaifenesin,"Cough, Mucus buildup","Chest congestion, Mucus clearance",Adults and children over 12 years,4/day
+Codeine,Fioricet,64,Codeine,"Pain, Cough","Pain, Cough suppression","Adults, caution for children",4/day
+Tylenol,Tramadol,16.34,Acetaminophen,"Pain, Fever","Headache, Body pain, Fever",Adults and children over 6 years,4/day
+Phenylephrine,Vazculep,28.43,Phenylephrine,Nasal congestion,"Stuffed nose, Nasal congestion",Adults and children over 12 years,3/day
+Pseudoephedrine,SudoGest,34.56,Pseudoephedrine,Nasal congestion,"Stuffed nose, Sinus congestion",Adults and children over 6 years,3/day
+Exedrin,Excedrin,43.56,"Acetaminophen, Aspirin, Caffeine",Headache,"Headache, Migraine",Adults,3/day
+Antihistamines,Zyrtec,18.43,"Acetaminophen, Aspirin, Caffeine",Allergy,"Sneezing, Itchy eyes, Runny nose",Adults and children over 6 years,1/day
+Afrin,afrin tablet,42.32,Oxymetazoline,Allergy,"Sneezing, Itchy eyes, Runny nose",Adults,1/day
+Alavert,Nostril.,98.55,Loratadine,Allergy,"Sneezing, Itchy eyes, Runny nose",Adults and children over 6 years,1/day
+Benadryl,AHIST,44.33,Diphenhydramine,"Allergy, Insomnia","Allergy, Sneezing, Itchy eyes, Sleep aid",Adults and children over 6 years,4/day
+Paracetamol,Dymadon,2.54,Paracetamol,"Pain, Fever","Headache, Body pain, Fever",Adults and children over 6 years,4/day
+Panadol,Mersyndol,33.43,Paracetamol,"Pain, Fever","Headache, Fever",Adults and children over 6 years,4/day
+Advil,Advil Liqui-Gels,21.65,Ibuprofen,"Pain, Inflammation","Headache, Muscle pain, Arthritis",Adults and children over 6 months,3/day
+Nystatin,Nadostine,32.9,Nystatin,Fungal infections,"Skin fungal infections, Oral thrush",Adults and children over 1 month,3/day
+Cephalexin,Keftab,32.18,Cephalexin,Bacterial infections,"Infection, Skin infections, Respiratory infections",Adults and children over 1 year,4/day
+Alex-L,Glenmark,48,Cephalexin,Bacterial infections,"Infection, Skin infections, Respiratory infections",Adults,4/day
+Glemont-F,Glenmark,191.84,Cephalexin,Bacterial infections,"Infection, Skin infections, Respiratory infections",Adults,4/day
+Cepodem,Sun Pharmaceuticals,162.8,"Cefpodoxime Proxetil, Clavulanic Acid",Respiratory tract infection,Throat Infection,Adults,2/day
+Dolo,Micro Labs Ltd,28.13,Paracetamol,"Temperature, Body Ache","Temperature, Body Ache",Adults,3/day
+Bilasure,Sun Pharmaceuticals,178.56,"Bilastine, Montelukast",Allergic rhinitis,"blocked or runny nose, sneezing, and itchy or watery eyes",Adults,2/day
+Famotidine,Pepcid,19.95,Famotidine,"Heartburn, Acid reflux","Heartburn, Indigestion",Adults and children over 12 years,2/day
+Docusate sodium,Colace,26.75,Docusate sodium,Constipation,"Hard stools, Infrequent stools",Adults and children over 6 years,2/day
+Lansoprazole,Prevacid,34.8,Lansoprazole,Acid reflux,"Heartburn, Indigestion",Adults,1/day
+Cetirizine,Zyrtec,22.75,Cetirizine,Allergy,"Sneezing, Runny nose, Hives",Adults and children over 2 years,1/day
+Loperamide,Imodium,27.7,Loperamide,Diarrhea,Frequent loose stools,Adults and children over 6 years,2/day
+Diphenhydramine,Benadryl,30,Diphenhydramine,"Allergy, Insomnia","Sneezing, Sleep aid, Itchy eyes",Adults and children over 6 years,3/day
+Fexofenadine,Allegra,40.25,Fexofenadine,Allergy,"Sneezing, Runny nose, Itchy eyes",Adults and children over 6 years,1/day
+Esomeprazole,Nexium,36.45,Esomeprazole,"GERD, Heartburn","Heartburn, Indigestion",Adults,1/day
+Bismuth subsalicylate,Pepto-Bismol,24.3,Bismuth subsalicylate,"Diarrhea, Nausea","Upset stomach, Diarrhea",Adults and children over 12 years,4/day
+Aluminum hydroxide,Alternagel,22.1,Aluminum hydroxide,Acidity,"Indigestion, Heartburn",Adults,2/day
+Magnesium hydroxide,Milk of Magnesia,18.25,Magnesium hydroxide,Constipation,"Bloating, Constipation",Adults and children over 6 years,1/day
+Simethicone,Gas-X,20.85,Simethicone,"Gas, Bloating",Abdominal discomfort,Adults and children over 2 years,4/day
+Naproxen,Aleve,35.5,Naproxen,"Pain, Inflammation","Back pain, Arthritis, Muscle pain",Adults and children over 12 years,2/day
+Omeprazole,Prilosec,32.6,Omeprazole,Acid reflux,"Heartburn, Indigestion",Adults,1/day
+Ranitidine,Zantac,21.1,Ranitidine,"Heartburn, Ulcer","Indigestion, Heartburn",Adults,2/day
+Polyethylene glycol,MiraLAX,33,Polyethylene glycol 3350,Constipation,Irregular bowel movement,Adults and children over 17 years,1/day
+Calcium carbonate,Tums,16.9,Calcium carbonate,Acidity,"Heartburn, Indigestion",Adults,3/day
+Levocetirizine,Xyzal,28.6,Levocetirizine,Allergy,"Sneezing, Runny nose, Itchy throat",Adults and children over 6 years,1/day
+Bisacodyl,Dulcolax,29,Bisacodyl,Constipation,Bowel irregularity,Adults and children over 6 years,1/day
+Loratadine,Claritin,25,Loratadine,Allergy,"Sneezing, Runny nose, Itchy eyes",Adults and children over 2 years,1/day
+Famotidine,Pepcid,19.95,Famotidine,"Heartburn, Acid reflux","Heartburn, Indigestion",Adults and children over 12 years,2/day
+Docusate sodium,Colace,26.75,Docusate sodium,Constipation,"Hard stools, Infrequent stools",Adults and children over 6 years,2/day
+Lansoprazole,Prevacid,34.8,Lansoprazole,Acid reflux,"Heartburn, Indigestion",Adults,1/day
+Cetirizine,Zyrtec,22.75,Cetirizine,Allergy,"Sneezing, Runny nose, Hives",Adults and children over 2 years,1/day
+Loperamide,Imodium,27.7,Loperamide,Diarrhea,Frequent loose stools,Adults and children over 6 years,2/day
+Loperamide,Imodium,27.7,Loperamide,Diarrhea,Frequent loose stools,Adults and children over 6 years,2/day
+Diphenhydramine,Benadryl,30,Diphenhydramine,"Allergy, Insomnia","Sneezing, Sleep aid, Itchy eyes",Adults and children over 6 years,3/day
+Fexofenadine,Allegra,40.25,Fexofenadine,Allergy,"Sneezing, Runny nose, Itchy eyes",Adults and children over 6 years,1/day
+Esomeprazole,Nexium,36.45,Esomeprazole,"GERD, Heartburn","Heartburn, Indigestion",Adults,1/day
+Docusate sodium,Colace,26.75,Docusate sodium,Constipation,"Hard stools, Infrequent stools",Adults and children over 6 years,2/day
+Docusate sodium,Colace,26.75,Docusate sodium,Constipation,"Hard stools, Infrequent stools",Adults and children over 6 years,2/day
+Fexofenadine,Allegra,40.25,Fexofenadine,Allergy,"Sneezing, Runny nose, Itchy eyes",Adults and children over 6 years,1/day
+Bismuth subsalicylate,Pepto-Bismol,24.3,Bismuth subsalicylate,"Diarrhea, Nausea","Upset stomach, Diarrhea",Adults and children over 12 years,4/day
+Aluminum hydroxide,Alternagel,22.1,Aluminum hydroxide,Acidity,"Indigestion, Heartburn",Adults,2/day
+Esomeprazole,Nexium,36.45,Esomeprazole,"GERD, Heartburn","Heartburn, Indigestion",Adults,1/day
+Diphenhydramine,Benadryl,30,Diphenhydramine,"Allergy, Insomnia","Sneezing, Sleep aid, Itchy eyes",Adults and children over 6 years,3/day
+Magnesium hydroxide,Milk of Magnesia,18.25,Magnesium hydroxide,Constipation,"Bloating, Constipation",Adults and children over 6 years,1/day
+Bismuth subsalicylate,Pepto-Bismol,24.3,Bismuth subsalicylate,"Diarrhea, Nausea","Upset stomach, Diarrhea",Adults and children over 12 years,4/day
+Famotidine,Pepcid,19.95,Famotidine,"Heartburn, Acid reflux","Heartburn, Indigestion",Adults and children over 12 years,2/day
+Bisacodyl,Dulcolax,29,Bisacodyl,Constipation,Bowel irregularity,Adults and children over 6 years,1/day
+Levocetirizine,Xyzal,28.6,Levocetirizine,Allergy,"Sneezing, Runny nose, Itchy throat",Adults and children over 6 years,1/day
+Magnesium hydroxide,Milk of Magnesia,18.25,Magnesium hydroxide,Constipation,"Bloating, Constipation",Adults and children over 6 years,1/day
+Loperamide,Imodium,27.7,Loperamide,Diarrhea,Frequent loose stools,Adults and children over 6 years,2/day
+Omeprazole,Prilosec,32.6,Omeprazole,Acid reflux,"Heartburn, Indigestion",Adults,1/day
+Aluminum hydroxide,Alternagel,22.1,Aluminum hydroxide,Acidity,"Indigestion, Heartburn",Adults,2/day
+Polyethylene glycol,MiraLAX,33,Polyethylene glycol 3350,Constipation,Irregular bowel movement,Adults and children over 17 years,1/day
+Esomeprazole,Nexium,36.45,Esomeprazole,"GERD, Heartburn","Heartburn, Indigestion",Adults,1/day
+Cetirizine,Zyrtec,22.75,Cetirizine,Allergy,"Sneezing, Runny nose, Hives",Adults and children over 2 years,1/day
+Loperamide,Imodium,27.7,Loperamide,Diarrhea,Frequent loose stools,Adults and children over 6 years,2/day
+Simethicone,Gas-X,20.85,Simethicone,"Gas, Bloating",Abdominal discomfort,Adults and children over 2 years,4/day
+Loperamide,Imodium,27.7,Loperamide,Diarrhea,Frequent loose stools,Adults and children over 6 years,2/day
+Famotidine,Pepcid,19.95,Famotidine,"Heartburn, Acid reflux","Heartburn, Indigestion",Adults and children over 12 years,2/day
+Loperamide,Imodium,27.7,Loperamide,Diarrhea,Frequent loose stools,Adults and children over 6 years,2/day
+Calcium carbonate,Tums,16.9,Calcium carbonate,Acidity,"Heartburn, Indigestion",Adults,3/day
+Famotidine,Pepcid,19.95,Famotidine,"Heartburn, Acid reflux","Heartburn, Indigestion",Adults and children over 12 years,2/day
+Polyethylene glycol,MiraLAX,33,Polyethylene glycol 3350,Constipation,Irregular bowel movement,Adults and children over 17 years,1/day
+Polyethylene glycol,MiraLAX,33,Polyethylene glycol 3350,Constipation,Irregular bowel movement,Adults and children over 17 years,1/day
+Naproxen,Aleve,35.5,Naproxen,"Pain, Inflammation","Back pain, Arthritis, Muscle pain",Adults and children over 12 years,2/day
+Magnesium hydroxide,Milk of Magnesia,18.25,Magnesium hydroxide,Constipation,"Bloating, Constipation",Adults and children over 6 years,1/day
+Loperamide,Imodium,27.7,Loperamide,Diarrhea,Frequent loose stools,Adults and children over 6 years,2/day
+Lansoprazole,Prevacid,34.8,Lansoprazole,Acid reflux,"Heartburn, Indigestion",Adults,1/day
+Bisacodyl,Dulcolax,29,Bisacodyl,Constipation,Bowel irregularity,Adults and children over 6 years,1/day
+Magnesium hydroxide,Milk of Magnesia,18.25,Magnesium hydroxide,Constipation,"Bloating, Constipation",Adults and children over 6 years,1/day
+Bisacodyl,Dulcolax,29,Bisacodyl,Constipation,Bowel irregularity,Adults and children over 6 years,1/day
+Aluminum hydroxide,Alternagel,22.1,Aluminum hydroxide,Acidity,"Indigestion, Heartburn",Adults,2/day
+Lansoprazole,Prevacid,34.8,Lansoprazole,Acid reflux,"Heartburn, Indigestion",Adults,1/day
+Esomeprazole,Nexium,36.45,Esomeprazole,"GERD, Heartburn","Heartburn, Indigestion",Adults,1/day
+Esomeprazole,Nexium,36.45,Esomeprazole,"GERD, Heartburn","Heartburn, Indigestion",Adults,1/day
+Bismuth subsalicylate,Pepto-Bismol,24.3,Bismuth subsalicylate,"Diarrhea, Nausea","Upset stomach, Diarrhea",Adults and children over 12 years,4/day
+Omeprazole,Prilosec,32.6,Omeprazole,Acid reflux,"Heartburn, Indigestion",Adults,1/day
+Loperamide,Imodium,27.7,Loperamide,Diarrhea,Frequent loose stools,Adults and children over 6 years,2/day
+Ranitidine,Zantac,21.1,Ranitidine,"Heartburn, Ulcer","Indigestion, Heartburn",Adults,2/day
+Lansoprazole,Prevacid,34.8,Lansoprazole,Acid reflux,"Heartburn, Indigestion",Adults,1/day
+Bisacodyl,Dulcolax,29,Bisacodyl,Constipation,Bowel irregularity,Adults and children over 6 years,1/day
+Calcium carbonate,Tums,16.9,Calcium carbonate,Acidity,"Heartburn, Indigestion",Adults,3/day
+Ranitidine,Zantac,21.1,Ranitidine,"Heartburn, Ulcer","Indigestion, Heartburn",Adults,2/day
+Levocetirizine,Xyzal,28.6,Levocetirizine,Allergy,"Sneezing, Runny nose, Itchy throat",Adults and children over 6 years,1/day
+Levocetirizine,Xyzal,28.6,Levocetirizine,Allergy,"Sneezing, Runny nose, Itchy throat",Adults and children over 6 years,1/day
+Polyethylene glycol,MiraLAX,33,Polyethylene glycol 3350,Constipation,Irregular bowel movement,Adults and children over 17 years,1/day
+Magnesium hydroxide,Milk of Magnesia,18.25,Magnesium hydroxide,Constipation,"Bloating, Constipation",Adults and children over 6 years,1/day
+Aluminum hydroxide,Alternagel,22.1,Aluminum hydroxide,Acidity,"Indigestion, Heartburn",Adults,2/day
+Bisacodyl,Dulcolax,29,Bisacodyl,Constipation,Bowel irregularity,Adults and children over 6 years,1/day
+Polyethylene glycol,MiraLAX,33,Polyethylene glycol 3350,Constipation,Irregular bowel movement,Adults and children over 17 years,1/day
+Cetirizine,Zyrtec,22.75,Cetirizine,Allergy,"Sneezing, Runny nose, Hives",Adults and children over 2 years,1/day
+Lansoprazole,Prevacid,34.8,Lansoprazole,Acid reflux,"Heartburn, Indigestion",Adults,1/day
+Diphenhydramine,Benadryl,30,Diphenhydramine,"Allergy, Insomnia","Sneezing, Sleep aid, Itchy eyes",Adults and children over 6 years,3/day
+Esomeprazole,Nexium,36.45,Esomeprazole,"GERD, Heartburn","Heartburn, Indigestion",Adults,1/day
+Aluminum hydroxide,Alternagel,22.1,Aluminum hydroxide,Acidity,"Indigestion, Heartburn",Adults,2/day
+Ranitidine,Zantac,21.1,Ranitidine,"Heartburn, Ulcer","Indigestion, Heartburn",Adults,2/day
+Levocetirizine,Xyzal,28.6,Levocetirizine,Allergy,"Sneezing, Runny nose, Itchy throat",Adults and children over 6 years,1/day
+Simethicone,Gas-X,20.85,Simethicone,"Gas, Bloating",Abdominal discomfort,Adults and children over 2 years,4/day
+Levocetirizine,Xyzal,28.6,Levocetirizine,Allergy,"Sneezing, Runny nose, Itchy throat",Adults and children over 6 years,1/day
+Esomeprazole,Nexium,36.45,Esomeprazole,"GERD, Heartburn","Heartburn, Indigestion",Adults,1/day
+Levocetirizine,Xyzal,28.6,Levocetirizine,Allergy,"Sneezing, Runny nose, Itchy throat",Adults and children over 6 years,1/day
+Simethicone,Gas-X,20.85,Simethicone,"Gas, Bloating",Abdominal discomfort,Adults and children over 2 years,4/day
+Ranitidine,Zantac,21.1,Ranitidine,"Heartburn, Ulcer","Indigestion, Heartburn",Adults,2/day
+Magnesium hydroxide,Milk of Magnesia,18.25,Magnesium hydroxide,Constipation,"Bloating, Constipation",Adults and children over 6 years,1/day
+Magnesium hydroxide,Milk of Magnesia,18.25,Magnesium hydroxide,Constipation,"Bloating, Constipation",Adults and children over 6 years,1/day
+Famotidine,Pepcid,19.95,Famotidine,"Heartburn, Acid reflux","Heartburn, Indigestion",Adults and children over 12 years,2/day
+Esomeprazole,Nexium,36.45,Esomeprazole,"GERD, Heartburn","Heartburn, Indigestion",Adults,1/day
+Loratadine,Claritin,25,Loratadine,Allergy,"Sneezing, Runny nose, Itchy eyes",Adults and children over 2 years,1/day
+Fexofenadine,Allegra,40.25,Fexofenadine,Allergy,"Sneezing, Runny nose, Itchy eyes",Adults and children over 6 years,1/day
+Loperamide,Imodium,27.7,Loperamide,Diarrhea,Frequent loose stools,Adults and children over 6 years,2/day
+Levocetirizine,Xyzal,28.6,Levocetirizine,Allergy,"Sneezing, Runny nose, Itchy throat",Adults and children over 6 years,1/day
+Bismuth subsalicylate,Pepto-Bismol,24.3,Bismuth subsalicylate,"Diarrhea, Nausea","Upset stomach, Diarrhea",Adults and children over 12 years,4/day
+Naproxen,Aleve,35.5,Naproxen,"Pain, Inflammation","Back pain, Arthritis, Muscle pain",Adults and children over 12 years,2/day
+Naproxen,Aleve,35.5,Naproxen,"Pain, Inflammation","Back pain, Arthritis, Muscle pain",Adults and children over 12 years,2/day
+Levocetirizine,Xyzal,28.6,Levocetirizine,Allergy,"Sneezing, Runny nose, Itchy throat",Adults and children over 6 years,1/day
+Naproxen,Aleve,35.5,Naproxen,"Pain, Inflammation","Back pain, Arthritis, Muscle pain",Adults and children over 12 years,2/day
+Docusate sodium,Colace,26.75,Docusate sodium,Constipation,"Hard stools, Infrequent stools",Adults and children over 6 years,2/day
+Naproxen,Aleve,35.5,Naproxen,"Pain, Inflammation","Back pain, Arthritis, Muscle pain",Adults and children over 12 years,2/day
+Simethicone,Gas-X,20.85,Simethicone,"Gas, Bloating",Abdominal discomfort,Adults and children over 2 years,4/day
+Polyethylene glycol,MiraLAX,33,Polyethylene glycol 3350,Constipation,Irregular bowel movement,Adults and children over 17 years,1/day
+Omeprazole,Prilosec,32.6,Omeprazole,Acid reflux,"Heartburn, Indigestion",Adults,1/day
+Cetirizine,Zyrtec,22.75,Cetirizine,Allergy,"Sneezing, Runny nose, Hives",Adults and children over 2 years,1/day
+Aluminum hydroxide,Alternagel,22.1,Aluminum hydroxide,Acidity,"Indigestion, Heartburn",Adults,2/day
+Ranitidine,Zantac,21.1,Ranitidine,"Heartburn, Ulcer","Indigestion, Heartburn",Adults,2/day
+Famotidine,Pepcid,19.95,Famotidine,"Heartburn, Acid reflux","Heartburn, Indigestion",Adults and children over 12 years,2/day
+Omeprazole,Prilosec,32.6,Omeprazole,Acid reflux,"Heartburn, Indigestion",Adults,1/day
+Bismuth subsalicylate,Pepto-Bismol,24.3,Bismuth subsalicylate,"Diarrhea, Nausea","Upset stomach, Diarrhea",Adults and children over 12 years,4/day

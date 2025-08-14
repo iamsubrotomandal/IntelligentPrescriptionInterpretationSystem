@@ -1,0 +1,76 @@
+{% extends 'layout.html' %}
+
+{% block body %}
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+.banner_w3lspvt {
+	min-height: 300px; /* Reduced from default */
+}
+.banner-top {
+	padding: 50px 0; /* Reduced vertical padding */
+}
+.w3layouts-banner-info {
+	padding: 20px 0; /* Reduced internal padding */
+	font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+.w3layouts-banner-info h3 {
+	font-weight: 700;
+	font-family: 'Inter', sans-serif;
+	letter-spacing: -0.02em;
+}
+.w3layouts-banner-info h4 {
+	font-weight: 400;
+	font-family: 'Inter', sans-serif;
+	letter-spacing: -0.01em;
+}
+</style>
+<!-- banner -->
+<section class="banner_w3lspvt" id="home">
+	<div class="csslider infinity" id="slider1">
+	
+				<div class="banner-top">
+					<div class="overlay">
+						<div class="container">
+							<div class="w3layouts-banner-info text-center">
+								<h3 class="text-wh">Automated Prescription Interpretation System</h3>
+								<h4 class="text-wh mx-auto my-4"><b>An AI-Driven Approach to Deciphering Handwritten Prescriptions</b></h4>
+								
+								<!-- Moved link below header -->
+								<div class="mt-4">
+<a href="{{ url_for('disease_prediction') }}" class="btn btn-light btn-lg" style="color: #fff; background-color: #007bff; border: none;">
+	Medical Prescription Detection Using Deeplearning
+</a>
+								</div>
+								<br>
+								
+							</div>
+						</div>
+					</div>
+				</div>
+	</div>
+</section>
+<!-- //banner -->
+
+
+<!-- //core values -->
+
+<!-- Products & Services -->
+<section class="blog py-5">
+	<div class="container py-md-5">
+		<!-- Our Services heading removed as per requirements -->
+		<div class="row blog-grids">
+
+			<div class="col-lg-4 col-md-6 blog-right mt-lg-0 mt-5 pt-lg-0 pt-md-5">
+
+				<!-- Image removed as per requirements -->
+
+				<!-- <img src="images/s4.jpg" class="img-fliud" alt="" /> -->
+				<!-- Link moved to banner section above -->
+			</div>
+		</div>
+	</div>
+</section>
+<!-- //Products & Services -->
+
+{% endblock %}

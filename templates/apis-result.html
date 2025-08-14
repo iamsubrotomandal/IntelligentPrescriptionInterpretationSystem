@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .container {
+            max-width: 1200px;
+            background: white;
+            padding: 0;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            margin-top: 30px;
+            overflow: hidden;
+        }
+        .results-header {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .results-header h1 {
+            margin: 0;
+            font-weight: 300;
+            font-size: 2.5rem;
+        }
+        .results-header p {
+            margin: 10px 0 0 0;
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+        .content-section {
+            padding: 30px;
+        }
+        .alert {
+            margin-bottom: 30px;
+            border-radius: 10px;
+            border: none;
+        }
+        .alert-warning {
+            background: linear-gradient(135deg, #f39c12, #e67e22);
+            color: white;
+            border-left: 4px solid #d68910;
+        }
+        .section-title {
+            color: #2c3e50;
+            font-weight: 300;
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+            text-align: center;
+        }
+        .table-container {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        /* Enhanced table styling */
+        .table {
+            margin-bottom: 0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .table th {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: 500;
+            border: none;
+        }
+        .table td {
+            padding: 12px 15px;
+            text-align: center;
+            vertical-align: middle;
+            border-bottom: 1px solid #dee2e6;
+        }
+        .table tbody tr:hover {
+            background-color: #e3f2fd;
+            transform: scale(1.01);
+            transition: all 0.3s ease;
+        }
+        .action-buttons {
+            text-align: center;
+            padding: 30px;
+            background: #f8f9fa;
+        }
+        .btn-analysis {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin-right: 15px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        }
+        .btn-analysis:hover {
+            color: white;
+            text-decoration: none;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+        }
+        .btn-retry {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+        }
+        .btn-retry:hover {
+            color: white;
+            text-decoration: none;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+        }
+        .drug-icon {
+            color: #667eea;
+            margin-right: 10px;
+        }
+        @media (max-width: 768px) {
+            .table { font-size: 0.9rem; }
+            .action-buttons .btn-analysis,
+            .action-buttons .btn-retry {
+                display: block;
+                margin: 10px auto;
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="results-header">
+            <h1><i class="fas fa-pills"></i> The Prescribed Drugs are:</h1>
+            {% if has_results is not defined or has_results %}
+            <p>Your prescription has been successfully analyzed</p>
+            {% endif %}
+        </div>
+
+        <div class="content-section">
+            <!-- Flash messages for errors -->
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                    <div class="alert alert-{{ category }} alert-dismissible fade show">
+                        {{ message }}
+                        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+
+            {% if has_results is defined and not has_results %}
+            <!-- Friendly empty-state when no results could be extracted -->
+            <div class="alert alert-warning text-center">
+                <p class="mb-2"><i class="fas fa-exclamation-triangle"></i> {{ error_message or "We couldn't extract any medicine names from this image." }}</p>
+                {% if error_details %}
+                <details style="margin:10px auto; max-width:900px; text-align:left; background:#ffffff22; padding:10px; border-radius:6px">
+                    <summary>Technical details</summary>
+                    <pre style="white-space:pre-wrap">{{ error_details }}</pre>
+                </details>
+                {% endif %}
+                <div style="margin-top:15px">
+                    <p>Try these tips:</p>
+                    <ul style="display:inline-block; text-align:left; margin:0">
+                        {% if tips %}
+                            {% for tip in tips %}
+                            <li>{{ tip }}</li>
+                            {% endfor %}
+                        {% else %}
+                            <li>Use a clearer, higher-resolution photo with good lighting.</li>
+                            <li>Ensure the prescription text is upright and not cut off.</li>
+                            <li>Avoid glare, blur, or extreme angle.</li>
+                            <li>Try cropping closer to the medicine names before uploading.</li>
+                        {% endif %}
+                    </ul>
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Warnings about partial matches or missing info -->
+            {% if warnings %}
+            <div class="alert alert-warning text-center">
+                <h4><i class="fas fa-exclamation-triangle"></i> Notes:</h4>
+                <ul style="display: inline-block; text-align: left;">
+                    {% for warning in warnings %}
+                    <li>{{ warning }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            <!-- Drug Information Section -->
+            {% if has_results is not defined or has_results %}
+            <div class="table-container">
+                <h2 class="section-title"><i class="fas fa-industry drug-icon"></i>Drug & Manufacturer</h2>
+                <div class="table-responsive">
+                    {{ lowest_price_details|safe }}
+                </div>
+            </div>
+
+            <!-- Additional Details Section -->
+            <div class="table-container">
+                <h2 class="section-title"><i class="fas fa-info-circle drug-icon"></i>Additional Drug Details</h2>
+                <div class="table-responsive">
+                    {{ full_details|safe }}
+                </div>
+            </div>
+            {% endif %}
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            {% if has_results is not defined or has_results %}
+                <a href="/analysis" class="btn-analysis">
+                    <i class="fas fa-microscope"></i> View Analysis
+                </a>
+            {% endif %}
+            <a href="/apis" class="btn-retry">
+                <i class="fas fa-upload"></i> Process Another Prescription
+            </a>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

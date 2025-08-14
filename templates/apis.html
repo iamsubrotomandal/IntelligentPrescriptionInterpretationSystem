@@ -1,0 +1,246 @@
+{% extends 'layout.html' %}
+
+{% block body %}
+<style>
+  .upload-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 4rem auto;
+    padding: 3rem;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    text-align: center;
+    backdrop-filter: blur(10px);
+  }
+  
+  .page-title {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 2rem;
+    font-weight: 300;
+    font-size: 2.5rem;
+  }
+  
+  .form-signin {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+  }
+  
+  .upload-label {
+    font-weight: 600;
+    color: #667eea;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    width: 100%;
+  }
+  
+  .form-control-file {
+    padding: 1rem;
+    border: 3px dashed #667eea;
+    border-radius: 15px;
+    background: #f8f9fa;
+    transition: all 0.3s ease;
+    width: 100%;
+  }
+  
+  .form-control-file:hover {
+    border-color: #764ba2;
+    background: #e3f2fd;
+  }
+  
+  .preview-image {
+    max-width: 100%;
+    max-height: 300px;
+    border: 2px solid #667eea;
+    border-radius: 15px;
+    margin: 1rem auto;
+    display: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+  
+  .btn-predict {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    min-width: 200px;
+  }
+  
+  .btn-predict:hover {
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  }
+  
+  .alert {
+    border-radius: 15px;
+    border: none;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .alert-danger {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+  }
+  
+  .upload-icon {
+    font-size: 3rem;
+    color: #667eea;
+    margin-bottom: 1rem;
+  }
+  
+  .upload-instructions {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+  }
+  
+  .file-input-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+
+  /* Style the file input for a custom button look */
+  .form-control-file::-webkit-file-upload-button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .form-control-file::file-selector-button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .form-control-file:hover::-webkit-file-upload-button,
+  .form-control-file:focus::-webkit-file-upload-button,
+  .form-control-file:hover::file-selector-button,
+  .form-control-file:focus::file-selector-button {
+    background: #0056b3;
+  }
+  
+  @media (max-width: 768px) {
+    .upload-container {
+      margin: 2rem 1rem;
+      padding: 2rem;
+    }
+    
+    .page-title {
+      font-size: 2rem;
+    }
+  }
+</style>
+  
+<!-- Flash messages -->
+{% if error %}
+<div class="alert alert-danger alert-dismissible fade show" role="alert" style="margin: 20px auto; max-width: 600px;">
+  {{ error }}
+  <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+    <span aria-hidden="true">&times;</span>
+  </button>
+</div>
+{% endif %}
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+  {% if messages %}
+    {% for category, message in messages %}
+    <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert" style="margin: 20px auto; max-width: 600px;">
+      {{ message }}
+      <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+
+<div class="container">
+  <h1 class="page-title">
+    <i class="fas fa-prescription-bottle-alt"></i> Medical Prescription Analysis
+  </h1>
+
+  <div class="upload-container">
+    <div class="upload-icon">
+      <i class="fas fa-cloud-upload-alt"></i>
+    </div>
+    
+    <form class="form-signin" method="post" enctype="multipart/form-data">
+      <h3 class="upload-label">Upload Prescription Image</h3>
+      
+      <div class="file-input-wrapper">
+        <input type="file" name="file" class="form-control-file" id="file-input" onchange="preview_image(event)" required accept="image/*">
+      </div>
+      
+      <!-- Image preview -->
+      <img id="output-image" class="preview-image" alt="Selected prescription image" />
+      
+      <button class="btn-predict" type="submit">
+        <i class="fas fa-search"></i> Analyze Prescription
+      </button>
+      
+      <div class="upload-instructions">
+        <small>Supported formats: JPEG, PNG, GIF, BMP | Maximum file size: 16MB</small>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="text/javascript">
+  function preview_image(event) {
+    var input = event.target;
+    
+    var reader = new FileReader();
+    reader.onload = function() {
+      var output = document.getElementById('output-image');
+      output.src = reader.result;
+      output.style.display = 'block';
+      
+      // Validate file type
+      const file = input.files[0];
+      const validTypes = ['image/jpeg', 'image/jpg', 'image/png', 'image/gif', 'image/bmp'];
+      if (file && !validTypes.includes(file.type)) {
+        alert('Please select a valid image file (JPEG, PNG, GIF, BMP)');
+        input.value = '';
+        output.style.display = 'none';
+      }
+    }
+    
+    if (input.files[0]) {
+      reader.readAsDataURL(input.files[0]);
+    }
+  }
+  
+  // Auto-dismiss flash messages after 5 seconds
+  setTimeout(function() {
+    var alerts = document.querySelectorAll('.alert');
+    alerts.forEach(function(alert) {
+      if (typeof bootstrap !== 'undefined' && bootstrap.Alert) {
+        var bsAlert = new bootstrap.Alert(alert);
+        bsAlert.close();
+      }
+    });
+  }, 5000);
+</script>
+{% endblock %}

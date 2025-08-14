@@ -1,0 +1,21 @@
+Drug,Composition,Ailment,Symptoms,Age Restriction,Dosage
+Acetaminophen,Acetaminophen,"Pain, Fever","Headache, Body pain, Fever",Adults and children over 6 years,4/day
+Ibuprofen,Ibuprofen,"Pain, Inflammation","Headache, Muscle pain, Arthritis",Adults and children over 6 months,3/day
+Aspirin,Acetylsalicylic Acid,"Pain, Inflammation","Headache, Arthritis, Heart attack prevention",Not recommended for children under 12,4/day
+Dextramethophan,Dextramethorphan,Cough,"Cough, Throat irritation",Not recommended for children under 2,4/day
+Guaifenisin,Guaifenesin,"Cough, Mucus buildup","Chest congestion, Mucus clearance",Adults and children over 12 years,4/day
+Codeine,Codeine,"Pain, Cough","Pain, Cough suppression","Adults, caution for children",4/day
+Tylenol,Acetaminophen,"Pain, Fever","Headache, Body pain, Fever",Adults and children over 6 years,4/day
+Phenylephrine,Phenylephrine,Nasal congestion,"Stuffed nose, Nasal congestion",Adults and children over 12 years,3/day
+Pseudoephedrine,Pseudoephedrine,Nasal congestion,"Stuffed nose, Sinus congestion",Adults and children over 6 years,3/day
+Exedrin,"Acetaminophen, Aspirin, Caffeine",Headache,"Headache, Migraine",Adults,3/day
+Alavert,Loratadine,Allergy,"Sneezing, Itchy eyes, Runny nose",Adults and children over 6 years,1/day
+Benadryl,Diphenhydramine,"Allergy, Insomnia","Allergy, Sneezing, Itchy eyes, Sleep aid",Adults and children over 6 years,4/day
+Paracetamol,Paracetamol,"Pain, Fever","Headache, Body pain, Fever",Adults and children over 6 years,4/day
+Panadol,Paracetamol,"Pain, Fever","Headache, Fever",Adults and children over 6 years,4/day
+Advil,Ibuprofen,"Pain, Inflammation","Headache, Muscle pain, Arthritis",Adults and children over 6 months,3/day
+Nystatin,Nystatin,Fungal infections,"Skin fungal infections, Oral thrush",Adults and children over 1 month,3/day
+Cephalexin,Cephalexin,Bacterial infections,"Infection, Skin infections, Respiratory infections",Adults and children over 1 year,4/day
+Cepodem,"Cefpodoxime Proxetil, Clavulanic Acid",Respiratory tract infection,Throat Infection,Adults,2/day
+Dolo,Paracetamol,"Temperature, Body Ache","Temperature, Body Ache",Adults,3/day
+Bilasure,"Bilastine, Montelukast",Allergic rhinitis,"blocked or runny nose, sneezing, and itchy or watery eyes",Adults,2/day
